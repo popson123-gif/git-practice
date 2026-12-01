@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 let name = "Nifemi";
 let course = "Computer Science";
 
